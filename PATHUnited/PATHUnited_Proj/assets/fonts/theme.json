@@ -1,0 +1,13 @@
+{
+    "theme_name": "ICT_Industrial_v2",
+    "colors": {
+        "background": "#3F3F3F",
+        "primary_text": "#E0B5FF",
+        "terminal_bg": "#1A1A1A",
+        "accent_blue": "#00A2E8"
+    },
+    "metadata": {
+        "author": "Heitor / ICT",
+        "version": "2.0.0-py"
+    }
+}
